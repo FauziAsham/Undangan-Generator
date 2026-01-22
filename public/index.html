@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Generator Link Undangan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>INVITATION LINK GENERATOR</h1>
+
+    <label>Nama Tamu</label>
+    <input type="text" id="nama" placeholder="Contoh: Fauzi Ganteng">
+
+    <label>Nomor WhatsApp</label>
+    <input type="text" id="phone" placeholder="628xxxxxxxxxx">
+
+    <label>Jenis Undangan</label>
+    <select id="jenis">
+      <option value="arini">Arini Undangan</option>
+      <option value="badri">Badri Undangan</option>
+    </select>
+
+    <button onclick="generate()">GENERATE</button>
+
+    <div class="result">
+      <h2>Link Undangan</h2>
+      <input type="text" id="link" readonly>
+      <a id="waBtn" target="_blank">KIRIM VIA WHATSAPP</a>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
